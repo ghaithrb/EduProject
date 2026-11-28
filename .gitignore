@@ -1,0 +1,9 @@
+@"
+bin/
+obj/
+.vs/
+.dotnet/
+*.user
+*.suo
+appsettings.Development.json
+"@ | Set-Content .gitignore
