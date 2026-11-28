@@ -76,37 +76,37 @@ L'admin reçoit un JWT puis l'utilise dans Swagger avec **Authorize**. Sans ce t
 
 ### Validation d'un compte étudiant
 
-![Utilisateurs en attente](../captures/user%20padding%20by%20admin.png)
+![Utilisateurs en attente](/captures/user%20padding%20by%20admin.png)
 
-![Approbation étudiant](../captures/approve%20user%20with%20id%201%20by%20admin.png)
+![Approbation étudiant](/captures/approve%20user%20with%20id%201%20by%20admin.png)
 
-![Login après approbation](../captures/login%20user%20after%20approved%20by%20admin.png)
+![Login après approbation](/captures/login%20user%20after%20approved%20by%20admin.png)
 
 L'admin consulte les comptes en attente puis appelle `PATCH /api/admin/users/{id}/approve`. Après validation, l'étudiant peut se connecter.
 
 ### Validation d'un encadrant
 
-![Inscription encadrant](../captures/register%20encardent.png)
+![Inscription encadrant](/captures/register%20encardent.png)
 
-![Encadrant en attente](../captures/pandding%20encadrent%20to%20login%20by%20admin.png)
+![Encadrant en attente](/captures/pandding%20encadrent%20to%20login%20by%20admin.png)
 
-![Approbation encadrant](../captures/approve%20encadrent%20to%20login%20by%20admin.png)
+![Approbation encadrant](/captures/approve%20encadrent%20to%20login%20by%20admin.png)
 
-![Login encadrant](../captures/encarent%20login%20done%20after%20approved.png)
+![Login encadrant](/captures/encarent%20login%20done%20after%20approved.png)
 
 Le même mécanisme protège les encadrants avant leur accès aux fonctions de proposition.
 
 ### Proposition et validation d'un sujet
 
-![Proposition de sujet](../captures/encarent%20post%20subject.png)
+![Proposition de sujet](/captures/encarent%20post%20subject.png)
 
-![Décision admin sur le sujet](../captures/PATCH%20apisubjects1decision.png)
+![Décision admin sur le sujet](/captures/PATCH%20apisubjects1decision.png)
 
 L'encadrant crée un sujet à l'état `Propose`. L'admin le valide ou le rejette avec `PATCH /api/subjects/{id}/decision`; une validation rend le sujet visible aux étudiants.
 
 ### Consultation des sujets
 
-![Sujets visibles](../captures/get%20subject%20by%20user%201.png)
+![Sujets visibles](/captures/get%20subject%20by%20user%201.png)
 
 L'étudiant consulte les sujets validés et peut rechercher par titre ou spécialité.
 
