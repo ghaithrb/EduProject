@@ -1,6 +1,6 @@
 # EduProject — version MVP
 
-Plateforme de gestion des projets étudiants réalisée pour le devoir. Le périmètre est volontairement compact : inscription/validation, sujets, demandes d'affectation, livrables et notifications automatiques. Les notes et soutenances peuvent être ajoutées dans le même modèle sans changer le cœur.
+Plateforme de gestion des projets étudiants
 
 ## Lancer
 
@@ -52,25 +52,25 @@ Ouvrir `http://localhost:5046/swagger`. La base PostgreSQL doit être démarrée
 
 ### Base de données PostgreSQL
 
-![PostgreSQL 17](../captures/database%20pg17.png)
+![PostgreSQL 17](/captures/database%20pg17.png)
 
 Cette capture montre l'instance PostgreSQL 17 et la base `eduproject` utilisée par l'API.
 
 ### Inscription étudiant
 
-![Inscription étudiant](../captures/register.png)
+![Inscription étudiant](/captures/register.png)
 
 L'utilisateur saisit ses informations et choisit le rôle étudiant (`role: 0`). Le compte est créé en attente de validation.
 
-![Inscription terminée](../captures/register%20done.png)
+![Inscription terminée](/captures/register%20done.png)
 
 La réponse confirme la création du compte et indique que la demande est envoyée à l'administrateur.
 
 ### Connexion et autorisation admin
 
-![Connexion admin](../captures/login%20admin.png)
+![Connexion admin](/captures/login%20admin.png)
 
-![Autorisation Swagger](../captures/admin%20autorasiation.png)
+![Autorisation Swagger](/captures/admin%20autorasiation.png)
 
 L'admin reçoit un JWT puis l'utilise dans Swagger avec **Authorize**. Sans ce token, l'API retourne `401 Unauthorized`.
 
